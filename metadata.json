@@ -1,0 +1,6 @@
+{
+  "name": "Gemini API 사용량 모니터",
+  "description": "현재 앱의 Gemini API 호출량, 토큰 소비, 남은 할당량을 시각적으로 확인하고 관리하는 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
